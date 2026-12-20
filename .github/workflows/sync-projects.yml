@@ -1,0 +1,72 @@
+# Copies screenshots, posters and PDFs of finished projects into the portfolio
+# and opens a pull request to review. See tools/PROJECT_SYNC.md.
+name: Sync project files
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # every day, 08:00 Tehran time
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Only this project (owner/repo). Empty = all projects."
+        required: false
+      tag:
+        description: "Release tag to use with the project above. Empty = latest."
+        required: false
+  repository_dispatch:
+    types: [project-released]   # sent by a project's own release workflow
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-projects
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pillow
+
+      - name: Copy files from the latest releases
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.PORTFOLIO_SYNC_TOKEN || github.token }}
+          ONLY: ${{ github.event.inputs.repo || github.event.client_payload.repo }}
+          TAG: ${{ github.event.inputs.tag || github.event.client_payload.tag }}
+        run: |
+          args=()
+          [ -n "$ONLY" ] && args+=(--only "$ONLY")
+          [ -n "$ONLY" ] && [ -n "$TAG" ] && args+=(--tag "$TAG")
+          python3 tools/sync_projects.py "${args[@]}" | tee sync.log
+          grep -q '^CHANGED_IMAGES=1' sync.log && echo "images=1" >> "$GITHUB_OUTPUT" || true
+          rm sync.log
+
+      - name: Rebuild the WebP images and the English page
+        if: steps.sync.outputs.images == '1'
+        run: |
+          python3 tools/optimize_images.py
+          python3 tools/build_en.py
+
+      - name: Open a pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/sync-project-files
+          delete-branch: true
+          commit-message: Update project files from the latest releases
+          title: Update project files from the latest releases
+          body-path: tools/.sync-summary.md
+          add-paths: |
+            *.jpg
+            *.png
+            *.pdf
+            img/**
+            en/index.html

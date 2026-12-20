@@ -1,0 +1,27 @@
+{
+  "_help": "Which files each project sends to the portfolio. See tools/PROJECT_SYNC.md.",
+  "projects": [
+    {
+      "repo": "monasaghafi/clinic-booking",
+      "files": [
+        {"from": "portfolio/home.png",    "to": "1home.jpg"},
+        {"from": "portfolio/booking.png", "to": "2booking.jpg"},
+        {"from": "portfolio/doctor.png",  "to": "3doctor.jpg"}
+      ]
+    },
+    {
+      "repo": "monasaghafi/iot-monitoring",
+      "files": [
+        {"from": "portfolio/poster.png", "to": "iot2025-poster.png"},
+        {"from": "portfolio/poster.png", "to": "img/iot-poster.jpg"}
+      ]
+    },
+    {
+      "repo": "monasaghafi/wearable-worker-safety-ns3",
+      "files": [
+        {"from": "portfolio/poster.pdf", "to": "wss2026-poster.pdf"},
+        {"from": "portfolio/poster.png", "to": "img/wss-poster.jpg"}
+      ]
+    }
+  ]
+}
