@@ -44,7 +44,7 @@ h1,h2,h3{margin:0;font-family:"Reem Kufi",Vazirmatn,sans-serif;font-weight:600;l
 html[data-lang=en] :is(h1,h2,h3,.me,.journal figcaption,.apptop,.chhead,.sttl,.mailbig,.paper cite){word-spacing:.1em}
 html[data-lang=fa] :is(h3,.journal figcaption,.apptop,.chhead,.sttl,.paper cite,.me){font-family:Vazirmatn,sans-serif;font-weight:700}
 p{margin:0}ul,ol{margin:0;padding:0;list-style:none}
-img{max-width:100%}
+img{max-width:100%;height:auto}
 .w{max-width:1180px;margin:auto;padding-inline:32px}
 .ic{width:20px;height:20px;flex:none}.ic.sm{width:16px;height:16px}.ic.big{width:24px;height:24px}.ic.huge{width:48px;height:48px;stroke-width:1.4}
 [dir=rtl] .flip{transform:scaleX(-1)}
@@ -140,13 +140,13 @@ html[data-lang=fa] .hero h1{line-height:1.12;letter-spacing:0}
 .stack li .fa{text-align:right}
 
 /* projects: clinic feature + a register of the rest */
-.feature{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;background:var(--sheet);padding:38px;margin-bottom:48px;align-items:center;box-shadow:0 1px 0 var(--rule)}
+.feature{display:grid;grid-template-columns:.85fr 1.5fr;gap:40px;background:var(--sheet);padding:38px;margin-bottom:48px;align-items:center;box-shadow:0 1px 0 var(--rule)}
 .feature h3{font-size:32px;margin-bottom:12px}
 .feature p{margin-bottom:14px}
 .fshots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fshots figure{margin:0}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.fshots .zoom{border:1px solid var(--rule);aspect-ratio:4/3;overflow:hidden}.fshots img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.fshots .zoom{border:1px solid var(--rule)}.fshots img{display:block;width:100%}
 .fshots figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
 .tags{display:flex;flex-wrap:wrap;gap:4px 6px;margin:12px 0}
 .tags li{font-size:13.5px;line-height:1.5;padding:2px 9px;border:1px solid var(--rule);border-radius:3px;color:var(--ink)}
@@ -173,7 +173,7 @@ html[data-lang=fa] .hero h1{line-height:1.12;letter-spacing:0}
 /* research */
 .paper{display:grid;grid-template-columns:1fr 260px;gap:44px;background:var(--sheet);padding:38px;margin-bottom:28px;align-items:start;box-shadow:0 1px 0 var(--rule)}
 .paper.talk{grid-template-columns:380px 1fr}
-.pimg{border:1px solid var(--rule);align-self:start}.pimg img{display:block}
+.pimg{border:1px solid var(--rule);align-self:start}.pimg img{display:block;width:100%}
 .award{display:inline-flex;align-items:center;gap:8px;color:var(--stamp);border:1.5px solid var(--stamp);font-weight:700;font-size:14px;padding:2px 12px;border-radius:99px;margin-bottom:16px}
 .award.plain{color:var(--mute);border-color:var(--rule)}
 .paper cite{display:block;font:600 clamp(22px,2.3vw,28px)/1.35 "Reem Kufi",sans-serif;margin-bottom:8px}
