@@ -16,7 +16,7 @@
 <link rel="alternate" hreflang="x-default" href="https://monasaghafi.github.io/">
 <meta name="author" content="Mona Saghafi">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#1F3A5F">
+<meta name="theme-color" content="#EEF3EC" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#14271F" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Mona Saghafi">
@@ -27,185 +27,205 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Bilingual Persian and English portfolio of software engineer Mona Saghafi, covering ERP work with Angular and ASP.NET Core, projects, research, skills and contact links. It has an interactive architecture diagram and workflow.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" type="image/webp" href="img/1home-800.webp" imagesrcset="img/1home-400.webp 400w, img/1home-800.webp 800w" imagesizes="(max-width:900px) 90vw, 460px" fetchpriority="high">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&display=swap"></noscript>
-<style>:root{--bg:#FAF6F0;--surf:#fffdf9;--ink:#1b2433;--mute:#5b6370;--line:#e6ddd0;--tint:#f3ede4;--teal:#1F3A5F;--teal2:#e1e7f0;--saff:#E2725B;--saff2:#fbe2da;--blue:#1F3A5F;--blue2:#e8edf4;--plum:#b5473a;--plum2:#f8e1db;--shadow:0 1px 2px rgba(31,58,95,.06),0 8px 24px -12px rgba(31,58,95,.2);color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#121722;--surf:#1a2130;--ink:#ece6dd;--mute:#a7adb8;--line:#2a3344;--tint:#161d2a;--teal:#a9c1e4;--teal2:#22314a;--saff:#f08a74;--saff2:#3d251f;--blue:#a9c1e4;--blue2:#1d2738;--plum:#f2a091;--plum2:#3d251f;--shadow:0 8px 24px -12px rgba(0,0,0,.6);color-scheme:dark}}
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500..700&family=Vazirmatn:wght@400..700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500..700&family=Vazirmatn:wght@400..700&display=swap"></noscript>
+<style>:root{--paper:#EEF3EC;--paper2:#E3ECE3;--sheet:#FAFCF8;--band:#DCE9DD;--ink:#173A2E;--mute:#4D685D;--rule:#BCD1C1;--stamp:#5B3C9E;--stamp2:#ECE6F6;--on:#FAFCF8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--paper:#14271F;--paper2:#182E25;--sheet:#1B332A;--band:#21402F;--ink:#E3EEE6;--mute:#A3BCB0;--rule:#2F5242;--stamp:#B9A4EC;--stamp2:#2C2641;--on:#14271F;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 "IBM Plex Sans Arabic",Tahoma,sans-serif}
-html[data-lang=en] body{font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.6}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 Vazirmatn,Tahoma,sans-serif;font-feature-settings:"ss01"}
+html[data-lang=en] body{line-height:1.65}
 html[data-lang=fa] .en,html[data-lang=en] .fa,[hidden]{display:none!important}
-a{color:var(--teal);text-underline-offset:.22em}
+a{color:var(--ink);text-decoration-color:var(--stamp);text-decoration-thickness:1.5px;text-underline-offset:.25em}
+a:hover{color:var(--stamp)}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--saff);outline-offset:3px}
-h1,h2,h3{margin:0;line-height:1.3;text-wrap:balance}
+:focus-visible{outline:2.5px solid var(--stamp);outline-offset:3px;border-radius:3px}
+h1,h2,h3{margin:0;font-family:"Reem Kufi",Vazirmatn,sans-serif;font-weight:600;line-height:1.3;text-wrap:balance}
+html[data-lang=en] :is(h1,h2,h3,.me,.journal figcaption,.apptop,.chhead,.sttl,.mailbig,.paper cite){word-spacing:.1em}
+html[data-lang=fa] :is(h3,.journal figcaption,.apptop,.chhead,.sttl,.paper cite,.me){font-family:Vazirmatn,sans-serif;font-weight:700}
 p{margin:0}ul,ol{margin:0;padding:0;list-style:none}
 img{max-width:100%}
-.w{max-width:1180px;margin:auto;padding-inline:28px}
-.ic{width:20px;height:20px;flex:none}.ic.sm{width:16px;height:16px}.ic.big{width:26px;height:26px}.ic.huge{width:54px;height:54px;stroke-width:1.4}
+.w{max-width:1180px;margin:auto;padding-inline:32px}
+.ic{width:20px;height:20px;flex:none}.ic.sm{width:16px;height:16px}.ic.big{width:24px;height:24px}.ic.huge{width:48px;height:48px;stroke-width:1.4}
 [dir=rtl] .flip{transform:scaleX(-1)}
 .mute{color:var(--mute)}.small{font-size:15px}
-.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--surf);padding:6px 12px;z-index:9}.skip:focus{top:8px}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--sheet);padding:6px 12px;z-index:9}.skip:focus{top:8px}
+.num{font-variant-numeric:tabular-nums}
 
-.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.barin{display:flex;align-items:center;gap:8px 26px;min-height:64px;flex-wrap:wrap}
-.me{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;margin-inline-end:auto}
-.mono{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--teal);color:#fff;font:700 13px/1 "IBM Plex Sans",sans-serif;letter-spacing:.02em}
-.bar nav{display:flex;gap:4px 22px;flex-wrap:wrap;font-size:15px}
-.bar nav a{color:var(--mute);text-decoration:none}.bar nav a:hover{color:var(--teal)}
-#lang{border:1px solid var(--line);background:var(--surf);border-radius:8px;padding:2px 12px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px)}
+.barin{display:flex;align-items:center;gap:8px 28px;min-height:64px;flex-wrap:wrap}
+.me{display:flex;align-items:center;gap:10px;font:600 18px/1 "Reem Kufi",sans-serif;color:var(--ink);text-decoration:none;margin-inline-end:auto}
+.mono{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--stamp);color:var(--stamp);font:600 13px/1 "Reem Kufi",sans-serif}
+.bar nav{display:flex;gap:4px 24px;flex-wrap:wrap;font-size:15px}
+.bar nav a{color:var(--mute);text-decoration:none}.bar nav a:hover{color:var(--ink)}
+#lang{border:1.5px solid var(--ink);border-radius:4px;padding:1px 11px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:none}
+#lang:hover{background:var(--ink);color:var(--on)}
 
-.hero{background:linear-gradient(180deg,var(--tint),var(--bg));overflow:hidden}
-.heroin{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-block:72px 88px}
-.kick{color:var(--teal);font-weight:700;font-size:17px;display:flex;align-items:center;gap:10px}
-.kick:before{content:"";width:28px;height:3px;border-radius:3px;background:var(--saff)}
-.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:700;line-height:1.08;margin:12px 0 22px;letter-spacing:-.015em}
-html[data-lang=fa] .hero h1{letter-spacing:0;line-height:1.2}
-.say{font-size:clamp(18px,1.7vw,21px);max-width:34em;color:var(--ink)}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);border-radius:10px;padding:8px 18px;text-decoration:none;font-weight:500;font-size:16px;transition:border-color .15s,background-color .15s}
-.btn:hover{border-color:var(--teal)}
-.btn.solid{background:var(--teal);border-color:var(--teal);color:#fff}.btn.solid:hover{background:color-mix(in srgb,var(--teal) 85%,#000)}
-@media(prefers-color-scheme:dark){.btn.solid,.mono{color:#121722}}
-.btn.icon{padding:8px 11px}
-.facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:38px;font-size:15px;color:var(--mute)}
-.facts li{display:flex;align-items:baseline;gap:8px}.facts b{color:var(--saff);font-size:22px}
+/* hero: name + work journal */
+.hero{padding-block:56px 128px}
+.heroin{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
+.role{color:var(--mute);font-size:18px}
+.hero h1{font-size:clamp(58px,10.5vw,148px);line-height:.98;font-weight:700;margin:14px 0 30px;letter-spacing:-.01em}
+html[data-lang=fa] .hero h1{line-height:1.12;letter-spacing:0}
+.say{font-size:clamp(18px,1.6vw,20px);max-width:32em}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:4px;padding:7px 18px;text-decoration:none;font-weight:500;font-size:16px}
+.btn:hover{background:var(--band);color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--on)}.btn.solid:hover{background:var(--stamp);border-color:var(--stamp);color:var(--on)}
+.btn.icon{padding:7px 10px}
 
-.collage{position:relative;min-height:470px}
-.collage figure{margin:0;position:absolute;background:var(--surf);border-radius:14px;box-shadow:var(--shadow);padding:8px}
-.collage figcaption{font-size:13px;color:var(--mute);padding:6px 6px 0}
-.collage img{display:block;border-radius:8px}
-.c1{inset-inline-start:0;top:20px;width:88%;padding-top:0!important}
-.c1 .win{display:flex;gap:6px;padding:10px 4px}.c1 .win i{width:9px;height:9px;border-radius:50%;background:var(--line)}
-.c2{width:38%;inset-inline-end:0;bottom:0;transform:rotate(3deg)}
-[dir=rtl] .c2{transform:rotate(-3deg)}
-.c3{width:24%;inset-inline-start:30%;bottom:-14px;transform:rotate(-4deg)}
-[dir=rtl] .c3{transform:rotate(4deg)}
-.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.zoom img{display:block;width:100%;height:auto}
+.journal{position:relative;margin:0;background:var(--sheet);padding:22px 26px 18px;padding-inline-start:58px;box-shadow:0 1px 0 var(--rule),0 18px 40px -28px color-mix(in srgb,var(--ink) 60%,transparent)}
+.journal:before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:34px;border-inline-end:1.5px dashed var(--rule);background:radial-gradient(circle at 50% 50%,var(--paper) 0 5px,transparent 5.5px) 0 6px/100% 28px repeat-y}
+.journal figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:600 19px/1.4 "Reem Kufi",sans-serif;padding-bottom:12px}
+.journal figcaption small{font:400 14px Vazirmatn,sans-serif;color:var(--mute)}
+.journal table{width:100%;border-collapse:collapse;font-size:16px;table-layout:fixed}.journal th:first-child{width:6.6em}
+.journal th{font-weight:500;font-size:13.5px;color:var(--mute);text-align:start;padding:4px 10px;border-bottom:1.5px solid var(--ink)}
+.journal td{padding:11px 10px;vertical-align:top;line-height:1.55}
+.journal tbody tr:nth-child(odd){background:var(--band)}
+.journal td:first-child{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;width:6.5em}
+.journal tfoot td{border-top:1.5px solid var(--ink);border-bottom:4px double var(--ink);font-weight:700;padding-block:10px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.tot b{font:700 26px/1.2 "Reem Kufi",sans-serif}
+.journal td.amt{text-align:end;white-space:nowrap}
+.seal{position:absolute;inset-inline-start:-34px;bottom:-112px;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;align-content:center;text-align:center;color:var(--stamp);border:3px solid var(--stamp);box-shadow:inset 0 0 0 5px var(--sheet),inset 0 0 0 6.5px var(--stamp);transform:rotate(-12deg);background:color-mix(in srgb,var(--sheet) 55%,transparent);pointer-events:none}
+.seal b{font:700 20px/1.15 "Reem Kufi",sans-serif}
+.seal span{font-size:11.5px;line-height:1.3;margin-top:4px;max-width:9em}
+@media(prefers-reduced-motion:no-preference){
+ .seal{animation:press .5s cubic-bezier(.2,.9,.3,1.2) .7s both}
+ @keyframes press{from{opacity:0;transform:rotate(-4deg) scale(1.7)}60%{opacity:1}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+ html{scroll-behavior:smooth}
+}
 
-.sec{padding-block:96px;scroll-margin-top:64px}
-.sec.tint{background:var(--tint)}
-.shead{max-width:46em;margin-bottom:40px}
-.shead h2{font-size:clamp(30px,3.6vw,44px);font-weight:700}
-.shead p{color:var(--mute);margin-top:10px;font-size:18px}
+/* sections */
+.sec{padding-block:104px;scroll-margin-top:64px}
+.sec.tint{background:var(--paper2)}
+.shead{margin-bottom:44px;max-width:44em}
+.shead h2{font-size:clamp(34px,4.4vw,52px);line-height:1.15}
+.shead p{color:var(--mute);margin-top:12px;font-size:18px}
 
-.app{background:var(--surf);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
-.apptop{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--line);font-weight:700;font-size:15px;background:var(--tint)}
-.apptop small{margin-inline-start:auto;font-weight:400;font-size:13px}
-.dots{display:flex;gap:6px}.dots i{width:10px;height:10px;border-radius:50%;background:#e66b5b}.dots i+i{background:#f1b94b}.dots i+i+i{background:#57b46b}
-.appbody{display:grid;grid-template-columns:250px 1fr;min-height:300px}
-.side{border-inline-end:1px solid var(--line);padding:12px;display:flex;flex-direction:column;gap:4px}
-.mod{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:none;border:0;border-radius:10px;padding:10px 14px;color:var(--mute)}
-.mod:hover{background:var(--tint);color:var(--ink)}
-.mod[aria-pressed=true]{background:var(--teal2);color:var(--teal);font-weight:700}
-.main{padding:32px 36px}
-.main h3{display:flex;align-items:center;gap:12px;font-size:24px;margin-bottom:18px;color:var(--teal)}
-.ticks li{position:relative;padding-inline-start:30px;margin-top:10px;font-size:17px}
-.ticks li:before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:16px;height:16px;border-radius:5px;background:var(--saff2);box-shadow:inset 0 0 0 2px var(--saff)}
+/* ERP explorer: an index-tabbed register */
+.app{background:var(--sheet);box-shadow:0 1px 0 var(--rule)}
+.apptop{display:flex;align-items:baseline;gap:14px;padding:14px 22px;border-bottom:1.5px solid var(--ink);font:600 18px "Reem Kufi",sans-serif}
+.apptop small{margin-inline-start:auto;font:400 13.5px Vazirmatn,sans-serif}
+.dots{display:none}
+.appbody{display:grid;grid-template-columns:240px 1fr;min-height:300px}
+.side{padding:14px 0;display:flex;flex-direction:column;gap:2px;background:var(--paper2)}
+.mod{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:none;border:0;border-inline-start:4px solid transparent;padding:10px 18px;color:var(--mute)}
+.mod:hover{color:var(--ink);background:var(--band)}
+.mod[aria-pressed=true]{background:var(--sheet);color:var(--ink);font-weight:700;border-color:var(--stamp)}
+.main{padding:34px 40px}
+.main h3{display:flex;align-items:center;gap:12px;font-size:26px;margin-bottom:16px}
+.ticks li{position:relative;padding-inline-start:28px;padding-block:7px;font-size:17px}
+.ticks li+li{border-top:1px dashed var(--rule)}
+.ticks li:before{content:"";position:absolute;inset-inline-start:2px;top:1.05em;width:12px;height:7px;border-inline-start:2px solid var(--stamp);border-bottom:2px solid var(--stamp);transform:rotate(-45deg)}
+[dir=rtl] .ticks li:before{transform:rotate(45deg)}
 
-.duo{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;margin-top:24px;align-items:start}
-.cheque{position:relative;border-radius:16px;padding:26px 30px;background:
- repeating-linear-gradient(135deg,transparent 0 10px,color-mix(in srgb,var(--blue) 5%,transparent) 10px 11px),var(--blue2);border:1px solid color-mix(in srgb,var(--blue) 25%,transparent)}
-.cheque:before{content:"";position:absolute;inset-block:16px;inset-inline-start:-1px;border-inline-start:3px dotted color-mix(in srgb,var(--blue) 45%,transparent)}
-.chhead{display:flex;justify-content:space-between;align-items:baseline;color:var(--blue);font-size:18px;margin-bottom:22px}
-.serial{font:500 14px/1 ui-monospace,Menlo,monospace;opacity:.7}
-.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.step{width:100%;background:var(--surf);border:1.5px solid transparent;border-radius:10px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:15px;color:var(--mute)}
-.step i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blue2);color:var(--blue);font-size:13px;font-weight:700}
-.step[aria-pressed=true]{border-color:var(--blue);color:var(--ink);font-weight:700}.step[aria-pressed=true] i{background:var(--blue);color:#fff}
-.chdesc{margin-top:20px;display:flex;align-items:center;gap:16px;min-height:3.5em}
-.stamp{flex:none;border:2px solid var(--plum);color:var(--plum);border-radius:8px;padding:0 12px;font-weight:700;transform:rotate(-4deg);font-size:15px}
-.stack{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
-.sttl{display:block;margin-bottom:12px;font-size:18px}
-.stack li{display:flex;flex-direction:column;padding:8px 14px;margin-top:6px;border-radius:8px;background:var(--tint);border-inline-start:4px solid var(--teal)}
-.stack li:nth-child(2){border-color:#3d5578}.stack li:nth-child(3){border-color:#5d6f8c}.stack li:nth-child(4){border-color:#9a7a86}.stack li:nth-child(5){border-color:#c9786a}.stack li:nth-child(6){border-color:var(--saff)}
+.duo{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;margin-top:28px;align-items:start}
+.cheque{position:relative;padding:26px 30px;background:repeating-linear-gradient(0deg,transparent 0 13px,color-mix(in srgb,var(--ink) 6%,transparent) 13px 14px),var(--sheet);box-shadow:0 1px 0 var(--rule)}
+.cheque:before{content:"";position:absolute;inset-block:0;inset-inline-start:0;border-inline-start:2px dashed var(--rule)}
+.chhead{display:flex;justify-content:space-between;align-items:baseline;font:600 19px "Reem Kufi",sans-serif;margin-bottom:22px}
+.serial{font:500 14px/1 Vazirmatn,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.step{width:100%;background:var(--sheet);border:1.5px solid var(--rule);border-radius:4px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:15px;color:var(--mute)}
+.step:hover{border-color:var(--ink);color:var(--ink)}
+.step i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1.5px solid currentColor;font-size:13px;font-weight:700}
+.step[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--on);font-weight:700}
+.chdesc{margin-top:22px;display:flex;align-items:center;gap:18px;min-height:3.5em}
+.stamp{flex:none;border:2px solid var(--stamp);color:var(--stamp);border-radius:4px;padding:0 12px;font-weight:700;transform:rotate(-5deg);font-size:15px}
+.stack{background:var(--sheet);padding:24px 26px;box-shadow:0 1px 0 var(--rule)}
+.sttl{display:block;margin-bottom:10px;font:600 19px "Reem Kufi",sans-serif}
+.stack li{display:flex;flex-direction:column;padding:7px 12px}
+.stack li:nth-child(odd){background:var(--band)}
 .stack b{font-size:15px}.stack span{font-size:14px;color:var(--mute);line-height:1.6}
 .stack li .fa{text-align:right}
 
-.feature{display:grid;grid-template-columns:1fr 1.3fr;gap:36px;background:var(--surf);border-radius:20px;padding:34px;box-shadow:var(--shadow);margin-bottom:28px;align-items:center}
-.feature h3{font-size:28px;margin-bottom:10px}
+/* projects: clinic feature + a register of the rest */
+.feature{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;background:var(--sheet);padding:38px;margin-bottom:48px;align-items:center;box-shadow:0 1px 0 var(--rule)}
+.feature h3{font-size:32px;margin-bottom:12px}
 .feature p{margin-bottom:14px}
 .fshots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.fshots figure{margin:0}.fshots .zoom{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
-.fshots figcaption{font-size:13px;color:var(--mute);margin-top:6px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
-.tags li{font-size:13px;line-height:1.5;padding:3px 10px;border-radius:6px;background:var(--teal2);color:var(--teal);font-weight:500}
-.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--surf);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.ctop{height:170px;display:grid;place-items:center}
-.ctop.photo{position:relative;overflow:hidden}.ctop.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
-.c-teal{background:var(--teal2);color:var(--teal)}.c-blue{background:var(--blue2);color:var(--blue)}.c-saff{background:var(--saff2);color:var(--saff)}.c-plum{background:var(--plum2);color:var(--plum)}
-.cbody{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-.cbody h3{font-size:20px;margin-bottom:6px}.cbody p{font-size:16px;color:var(--mute)}
-.cbody .tags{margin-top:auto;padding-top:14px}
+.fshots figure{margin:0}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.fshots .zoom{border:1px solid var(--rule);aspect-ratio:4/3;overflow:hidden}.fshots img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.fshots figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 6px;margin:12px 0}
+.tags li{font-size:13.5px;line-height:1.5;padding:2px 9px;border:1px solid var(--rule);border-radius:3px;color:var(--ink)}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+.cards{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.card{display:block}
+.card:nth-child(odd){background:var(--band)}
+.ctop{display:none}
+.cbody{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,13em) auto;gap:6px 28px;align-items:baseline;padding:18px 16px}
+.cbody h3{font-size:20px}
+.cbody p{font-size:16px;color:var(--mute);line-height:1.7}
+.cbody .tags{margin:0;grid-column:3}
+.cbody .more{white-space:nowrap}
 
-.tl{position:relative;max-width:900px}
-.tl:before{content:"";position:absolute;inset-block:10px;inset-inline-start:179px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:150px 1fr;gap:58px;padding-bottom:36px;position:relative}
-.tl li:after{content:"";position:absolute;inset-inline-start:173px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
-.tl li:first-child:after{background:var(--saff);border-color:var(--saff)}
-.tl time{color:var(--mute);font-size:15px;padding-top:2px;text-align:end}
-.tl h3{font-size:20px}.org{color:var(--teal);font-weight:500}.tl p{margin-top:6px;max-width:40em}
+/* experience */
+.tl{position:relative;max-width:920px}
+.tl:before{content:"";position:absolute;inset-block:12px;inset-inline-start:179px;width:1.5px;background:var(--rule)}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:58px;padding-bottom:40px;position:relative}
+.tl li:after{content:"";position:absolute;inset-inline-start:174px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.tl li:first-child:after{background:var(--stamp);border-color:var(--stamp)}
+.tl time{color:var(--mute);font-size:15px;padding-top:3px;text-align:end;font-variant-numeric:tabular-nums}
+.tl h3{font-size:22px}.org{color:var(--mute);font-weight:500;font-family:Vazirmatn,sans-serif}.tl p{margin-top:6px;max-width:40em}
 
-.paper{display:grid;grid-template-columns:1fr 260px;gap:40px;background:var(--surf);border-radius:20px;padding:34px;box-shadow:var(--shadow);margin-bottom:24px;align-items:start}
+/* research */
+.paper{display:grid;grid-template-columns:1fr 260px;gap:44px;background:var(--sheet);padding:38px;margin-bottom:28px;align-items:start;box-shadow:0 1px 0 var(--rule)}
 .paper.talk{grid-template-columns:380px 1fr}
-.pimg{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
-.award{display:inline-flex;align-items:center;gap:8px;background:var(--saff2);color:color-mix(in srgb,var(--saff) 40%,var(--ink));font-weight:700;font-size:14px;padding:3px 12px;border-radius:99px;margin-bottom:14px}
-.award.plain{background:var(--teal2);color:var(--teal)}
-.paper cite{display:block;font-style:normal;font-weight:700;font-size:clamp(22px,2.3vw,28px);line-height:1.35;margin-bottom:8px}
-.paper h3{font-size:22px;margin-bottom:6px}
+.pimg{border:1px solid var(--rule);align-self:start}.pimg img{display:block}
+.award{display:inline-flex;align-items:center;gap:8px;color:var(--stamp);border:1.5px solid var(--stamp);font-weight:700;font-size:14px;padding:2px 12px;border-radius:99px;margin-bottom:16px}
+.award.plain{color:var(--mute);border-color:var(--rule)}
+.paper cite{display:block;font:600 clamp(22px,2.3vw,28px)/1.35 "Reem Kufi",sans-serif;margin-bottom:8px}
+.paper h3{font-size:24px;margin-bottom:6px}
 .paper .ptxt>p{margin-top:10px}
 .it{font-style:italic;color:var(--mute)}
 .links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important}
-.edu{background:var(--surf);border-radius:20px;padding:28px 34px;box-shadow:var(--shadow)}
-.edu h3{font-size:21px}.edu p{margin-top:6px;color:var(--mute)}
+.edu{border-top:1.5px solid var(--ink);padding-top:22px}
+.edu h3{font-size:22px}.edu p{margin-top:6px;color:var(--mute)}
 
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
-.sk{border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:var(--surf)}
-.sk h3{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--teal)}
-.sk .tags{margin-bottom:0}.sk .tags li{background:var(--tint);color:var(--ink)}
-.certs{margin-top:22px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:36px 40px}
+.sk h3{display:flex;align-items:center;gap:10px;font-size:20px;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
+.sk .tags{margin-bottom:0}
+.certs{margin-top:36px;max-width:50em}
 
-.contact{background:var(--teal);color:#fff;padding-block:88px;scroll-margin-top:64px}
-@media(prefers-color-scheme:dark){.contact{background:#16253b}}
-.contact h2{font-size:clamp(32px,4.4vw,54px)}
-.contact p{max-width:38em;margin-top:12px;font-size:19px;opacity:.9}
-.mailbig{display:inline-block;color:#fff;font-size:clamp(22px,3.4vw,40px);font-weight:700;margin-top:26px;text-decoration-color:var(--saff);text-decoration-thickness:3px;overflow-wrap:anywhere}
-.btn.light{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}.btn.light:hover{border-color:#fff}
-.foot{padding-block:26px;color:var(--mute);font-size:14px}
+/* contact */
+.contact{background:var(--ink);color:var(--on);padding-block:96px;scroll-margin-top:64px}
+.contact h2{font-size:clamp(36px,5vw,60px)}
+.contact p{max-width:38em;margin-top:12px;font-size:19px;opacity:.85}
+.mailbig{display:inline-block;color:var(--on);font:600 clamp(22px,3.4vw,40px)/1.3 "Reem Kufi",sans-serif;margin-top:26px;text-decoration-color:var(--stamp2);text-decoration-thickness:2px;overflow-wrap:anywhere}
+.mailbig:hover{color:var(--stamp2)}
+.btn.light{border-color:color-mix(in srgb,var(--on) 50%,transparent);color:var(--on)}.btn.light:hover{border-color:var(--on);background:transparent;color:var(--on)}
+.foot{padding-block:28px;color:var(--mute);font-size:14px}
 
 dialog{border:0;padding:0;background:none;max-width:94vw}
-dialog img{max-width:94vw;max-height:90vh;display:block;border-radius:8px}
-dialog::backdrop{background:rgba(8,16,20,.88)}
+dialog img{max-width:94vw;max-height:90vh;display:block}
+dialog::backdrop{background:color-mix(in srgb,#08140F 90%,transparent)}
 
 @media(max-width:980px){
- .heroin{grid-template-columns:1fr;padding-block:48px 64px}
- .collage{min-height:0;aspect-ratio:1/.8}
+ .heroin{grid-template-columns:minmax(0,1fr);gap:64px}
  .duo,.feature,.paper,.paper.talk{grid-template-columns:1fr}
  .paper .pimg{max-width:320px}.paper.talk .pimg{max-width:none;order:2}
- .cards{grid-template-columns:1fr 1fr}
+ .cbody{grid-template-columns:minmax(0,13em) minmax(0,1fr) auto}.cbody .tags{grid-column:2}
 }
 @media(max-width:700px){
  .w{padding-inline:20px}body{font-size:16px}
  .bar nav{display:none}
- .sec{padding-block:64px}
+ .hero{padding-block:36px 112px}
+ .journal{padding-inline:40px 12px}.journal:before{width:24px}.journal table{font-size:15px}.journal th:first-child{width:5.6em}.journal td{padding-inline:6px}
+ .seal{width:104px;height:104px;inset-inline-start:-8px;bottom:-92px}.seal b{font-size:17px}.seal span{font-size:10px}
+ .sec{padding-block:72px}
  .appbody{grid-template-columns:1fr}
- .side{flex-direction:row;overflow-x:auto;border-inline-end:0;border-bottom:1px solid var(--line)}
- .mod{white-space:nowrap;width:auto}
+ .side{flex-direction:row;overflow-x:auto;padding:0}
+ .mod{white-space:nowrap;width:auto;border-inline-start:0;border-bottom:3px solid transparent}
  .main{padding:24px 20px}
  .apptop small{display:none}
  .flow{grid-template-columns:1fr 1fr 1fr}
- .cards,.fshots{grid-template-columns:1fr}
+ .fshots{grid-template-columns:1fr}
+ .cbody{grid-template-columns:1fr;padding:18px 12px}.cbody .tags{grid-column:auto}
  .feature,.paper{padding:22px}
- .tl:before{inset-inline-start:6px}.tl li{grid-template-columns:1fr;gap:2px;padding-inline-start:32px}.tl li:after{inset-inline-start:0}.tl time{text-align:start}
- .collage{aspect-ratio:1/.95}
- .c1{width:100%}
- .ctop{height:130px}
+ .tl:before{inset-inline-start:5px}.tl li{grid-template-columns:1fr;gap:2px;padding-inline-start:30px}.tl li:after{inset-inline-start:0}.tl time{text-align:start}
 }
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body><a class="skip" href="#erp"><span class="fa">رفتن به محتوا</span><span class="en" lang="en" dir="ltr">Skip to content</span></a>
 <header class="bar"><div class="w barin"><a class="me" href="#top"><span class="mono" aria-hidden="true">MS</span><span class="fa">مونا ثقفی</span><span class="en" lang="en" dir="ltr">Mona Saghafi</span></a><nav aria-label="Sections">
 <a href="#erp"><span class="fa">کار در ابرش</span><span class="en" lang="en" dir="ltr">Work</span></a>
@@ -215,16 +235,15 @@ dialog::backdrop{background:rgba(8,16,20,.88)}
 <a href="#contact"><span class="fa">تماس</span><span class="en" lang="en" dir="ltr">Contact</span></a>
 </nav><a id="lang" href="en/" hreflang="en" lang="en">EN</a></div></header>
 <section class="hero" id="top"><div class="w heroin"><div class="htxt">
-<p class="kick"><span class="fa">مهندس نرم‌افزار، مشهد</span><span class="en" lang="en" dir="ltr">Software engineer, Mashhad</span></p>
+<p class="role"><span class="fa">مهندس نرم‌افزار، مشهد</span><span class="en" lang="en" dir="ltr">Software engineer in Mashhad</span></p>
 <h1><span class="fa">مونا ثقفی</span><span class="en" lang="en" dir="ltr">Mona Saghafi</span></h1>
 <p class="say"><span class="fa">در شرکت ابرش روی ERP و سامانه‌ی اطلاعات بیمارستانی کار می‌کنم؛ از رابط Angular تا قواعد کسب‌وکار در ASP.NET&nbsp;Core و پایگاه داده‌ی SQL&nbsp;Server. در کنارش روی اینترنت اشیا پژوهش می‌کنم.</span><span class="en" lang="en" dir="ltr">At Abrash I build an ERP and hospital information system, from the Angular interface to the business rules in ASP.NET Core and the SQL Server database. On the side, I do research on IoT.</span></p>
 <div class="acts"><a class="btn solid" href="mailto:m.saghafi2002@gmail.com"><svg class="ic" aria-hidden="true" fill="currentColor" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg><span class="fa">ایمیل بزنید</span><span class="en" lang="en" dir="ltr">Email me</span></a><a class="btn" href="Mona_Saghafi_Resume.pdf" download><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg><span class="fa">دانلود رزومه</span><span class="en" lang="en" dir="ltr">Résumé (PDF)</span></a><a class="btn icon" href="https://github.com/monasaghafi" aria-label="GitHub"><svg class="ic" aria-hidden="true" fill="currentColor" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a><a class="btn icon" href="https://linkedin.com/in/mona-saghafi" aria-label="LinkedIn"><svg class="ic" aria-hidden="true" fill="currentColor" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a></div>
-<ul class="facts"><li><b dir="ltr"><span class="fa">۹۰۰+</span><span class="en" lang="en" dir="ltr">900+</span></b><span class="fa">کامیت در ERP ابرش</span><span class="en" lang="en" dir="ltr">commits to the Abrash ERP</span></li><li><b>IEEE</b><span class="fa">مقاله‌ی منتخب و پوستر برتر IoT 2025</span><span class="en" lang="en" dir="ltr">Selected paper and Best Poster, IoT 2025</span></li></ul>
-</div><div class="collage" aria-label="Work samples">
-<figure class="c1"><div class="win"><i></i><i></i><i></i></div><button type="button" class="zoom" data-src="img/1home-full.webp"><img decoding="async" src="img/1home-800.webp" srcset="img/1home-400.webp 400w, img/1home-800.webp 800w" sizes="(max-width:900px) 90vw, 460px" alt="صفحه اصلی سایت کلینیک" data-alt-en="Clinic booking site, home page" data-alt-fa="سایت نوبت‌دهی کلینیک، صفحه اصلی" width="1400" height="887" fetchpriority="high"></button><figcaption><span class="fa">نوبت‌دهی کلینیک</span><span class="en" lang="en" dir="ltr">Clinic booking</span></figcaption></figure>
-<figure class="c2"><button type="button" class="zoom" data-src="img/prototype-full.webp"><img decoding="async" src="img/prototype-800.webp" srcset="img/prototype-400.webp 400w, img/prototype-800.webp 800w" sizes="(max-width:900px) 35vw, 200px" alt="نمونه‌ی سخت‌افزاری IoT" data-alt-en="IoT hardware prototype with Arduino, LoRa and an LCD" data-alt-fa="نمونه‌ی سخت‌افزاری IoT با آردوینو، LoRa و نمایشگر" width="652" height="862"></button><figcaption><span class="fa">نمونه‌ی سخت‌افزاری پایش گاز</span><span class="en" lang="en" dir="ltr">Gas monitoring prototype</span></figcaption></figure>
-<figure class="c3"><button type="button" class="zoom" data-src="img/iot-poster-full.webp"><img decoding="async" src="img/iot-poster-800.webp" srcset="img/iot-poster-400.webp 400w, img/iot-poster-800.webp 800w" sizes="(max-width:900px) 22vw, 130px" alt="پوستر IoT 2025" data-alt-en="IoT 2025 poster" data-alt-fa="پوستر IoT 2025" width="800" height="1134"></button><figcaption><span class="fa">پوستر برتر</span><span class="en" lang="en" dir="ltr">Best Poster</span></figcaption></figure>
-</div></div></section>
+</div><figure class="journal"><figcaption><span class="fa">دفتر روزنامه‌ی کاری</span><span class="en" lang="en" dir="ltr">Work journal</span><small><span class="fa">از ۱۴۰۱ تا امروز</span><span class="en" lang="en" dir="ltr">2023 to today</span></small></figcaption>
+<table><thead><tr><th scope="col"><span class="fa">تاریخ</span><span class="en" lang="en" dir="ltr">Date</span></th><th scope="col"><span class="fa">شرح</span><span class="en" lang="en" dir="ltr">Entry</span></th></tr></thead><tbody><tr><td><span class="fa">۱۴۰۱/۱۰</span><span class="en" lang="en" dir="ltr">Jan 2023</span></td><td><span class="fa">دستیار آموزشی، دانشگاه فردوسی مشهد</span><span class="en" lang="en" dir="ltr">Teaching assistant, Ferdowsi University of Mashhad</span></td></tr><tr><td><span class="fa">۱۴۰۳/۱۲</span><span class="en" lang="en" dir="ltr">Mar 2025</span></td><td><span class="fa">عضو تیم ERP و سامانه‌ی بیمارستانی ابرش</span><span class="en" lang="en" dir="ltr">Joined the team behind the Abrash ERP and hospital system</span></td></tr><tr><td><span class="fa">۱۴۰۴/۰۸</span><span class="en" lang="en" dir="ltr">Oct 2025</span></td><td><span class="fa">مقاله‌ی منتخب و پوستر برتر، IEEE IoT 2025</span><span class="en" lang="en" dir="ltr">Selected paper and Best Poster, IEEE IoT 2025</span></td></tr><tr><td><span class="fa">۱۴۰۵/۰۹</span><span class="en" lang="en" dir="ltr">Dec 2026</span></td><td><span class="fa">ارائه در سمینار زمستانه‌ی دانشگاه شریف</span><span class="en" lang="en" dir="ltr">Talk at the Sharif Winter Seminar Series</span></td></tr></tbody>
+<tfoot><tr><td colspan="2"><div class="tot"><span><span class="fa">کامیت در ERP ابرش تا امروز</span><span class="en" lang="en" dir="ltr">Commits to the Abrash ERP so far</span></span><b class="num" dir="ltr"><span class="fa">۹۰۰+</span><span class="en" lang="en" dir="ltr">900+</span></b></div></td></tr></tfoot></table>
+<div class="seal" aria-hidden="true"><b><span class="fa">مونا ثقفی</span><span class="en" lang="en" dir="ltr">Mona Saghafi</span></b><span><span class="fa">مهندس نرم‌افزار</span><span class="en" lang="en" dir="ltr">Software engineer</span></span></div>
+</figure></div></section>
 <main>
 <section class="sec" id="erp"><div class="w">
 <div class="shead"><h2><span class="fa">ERP و سامانه‌ی بیمارستانی ابرش</span><span class="en" lang="en" dir="ltr">The Abrash ERP and hospital system</span></h2><p><span class="fa">از اسفند ۱۴۰۳ به‌عنوان عضو تیم، بیش از ۹۰۰ کامیت و کار روی بیش از ۱۰۰ بخش از فرانت‌اند. یک ماژول را انتخاب کنید.</span><span class="en" lang="en" dir="ltr">Since March 2025, as part of the team: 900+ commits and work on more than 100 feature areas of the front end. Pick a module.</span></p></div>
